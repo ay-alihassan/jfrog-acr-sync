@@ -1,0 +1,4 @@
+version: v1.1.0
+steps:
+  - cmd: bash /sync-jfrog-images.sh
+    timeout: 3600
